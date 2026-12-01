@@ -1,8 +1,8 @@
 # Read-Me
 Profile
 <div align="center">
-  <h1>Hi, I'm [Your Name] 👋</h1>
-  <p><strong>Year [1 or 2] T Level Digital Development Student | Aspiring Software Developer</strong></p>
+  <h1>Hi, I'm Dino </h1>
+  <p><strong>Year 1 T Level Digital Development Student | Aspiring Software Developer</strong></p>
 
   <p>
     <a href="https://linkedin.com/in/YOUR_USERNAME">
@@ -20,10 +20,10 @@ Profile
 ---
 
 ### 🎓 About My T Level Journey
-- 💻 Studying **T Level Digital Production, Design and Development** (2-year Level 3 technical qualification)
-- 🏢 Completing a **315-hour industry placement** with **[Company / Organisation Name]** — *working on [briefly mention your placement tasks, e.g., web features, testing, or data workflows]*
-- 🧪 Building skills across **problem solving, programming, data, digital environments, testing, and security**
-- 🎯 Next step: aiming for a **software development apprenticeship, degree apprenticeship, or university computing degree**
+-  Studying **T Level Digital Production, Design and Development** (2-year Level 3 technical qualification)
+-  Completing a **315-hour industry placement** with **[Company / Organisation Name]** — *working on [briefly mention your placement tasks, e.g., web features, testing, or data workflows]*
+-  Building skills across **problem solving, programming, data, digital environments, testing, and security**
+-  Next step: aiming for a **software development apprenticeship, degree apprenticeship, or university computing degree**
 
 ---
 
@@ -48,7 +48,7 @@ Profile
 
 ---
 
-### 📂 Course & Personal Projects
+###  Course & Personal Projects
 
 | Project | What It Does | Tech Stack |
 | :--- | :--- | :--- |
